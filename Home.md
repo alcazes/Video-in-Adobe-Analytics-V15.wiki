@@ -13,5 +13,6 @@ Welcome to the Video-in-Adobe-Analytics-V15 wiki!
 > - [ ] Android Video Milestone implementation steps Adobe Analytics V15
 > - [ ] Data Insertion API and Video Milestone
 > - [ ] How to test and Validate Video Milestone 
+>
 > Completed
 > - [X] JS Video Milestone implementation steps with Adobe Analytics V15
