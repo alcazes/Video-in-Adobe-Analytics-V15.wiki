@@ -7,3 +7,7 @@ Welcome to the Video-in-Adobe-Analytics-V15 wiki!
 [3. Adobe Analytics V15 and Video Milestone Implementation: Call Media Module methods at the right time](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/3.%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Call-Media-Module-methods-at-the-right-time)
 
 [3.1 Adobe Analytics V15 and Video Milestone Implementation: Media tracking JS implementation](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/3.1%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Media-tracking---JS-implementation)
+
+> To Come:
+> [ ] IOS Video Milestone implementation steps with Adobe Analytics V15
+> [ ] Android Video Milestone implementation steps Adobe Analytics V15
