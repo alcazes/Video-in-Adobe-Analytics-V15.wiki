@@ -11,5 +11,6 @@ Welcome to the Video-in-Adobe-Analytics-V15 wiki!
 > To Come:
 > - [ ] IOS Video Milestone implementation steps with Adobe Analytics V15
 > - [ ] Android Video Milestone implementation steps Adobe Analytics V15
+>
 > Completed
 > - [X] JS Video Milestone implementation steps with Adobe Analytics V15
