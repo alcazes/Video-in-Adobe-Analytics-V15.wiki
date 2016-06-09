@@ -24,3 +24,6 @@ Welcome to the Video-in-Adobe-Analytics-V15 wiki!
 >
 > Completed
 > - [X] JS Video Milestone implementation steps with Adobe Analytics V15
+> - [X] Youtube Ifame single player
+> - [X] Youtube Ifame multiple player
+> - [X] HTML5 player
