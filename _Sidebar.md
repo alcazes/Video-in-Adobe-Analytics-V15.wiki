@@ -5,3 +5,11 @@
 [3. Adobe Analytics V15 and Video Milestone Implementation: Call Media Module methods at the right time](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/3.%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Call-Media-Module-methods-at-the-right-time)
 
 [3.1 Adobe Analytics V15 and Video Milestone Implementation: Media tracking JS implementation](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/3.1%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Media-tracking---JS-implementation)
+
+[4. Adobe Analytics V15 and Video Milestone Implementation: Video Players JS implementation examples](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Video-Players---JS-implementation-examples)
+
+   [4.1 Adobe Analytics V15 and Video Milestone Implementation: Youtube iframe single player](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4.1%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Youtube-iframe-single-player)
+  
+   [4.2 Adobe Analytics V15 and Video Milestone Implementation: Youtube iframe multiple player](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4.2%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-Youtube-iframe-multiple-player)
+  
+   [4.3 Adobe Analytics V15 and Video Milestone Implementation: HTML5 single video player](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4.3%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-HTML5-single-video-player)
