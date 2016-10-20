@@ -29,6 +29,8 @@ Welcome to the Video-in-Adobe-Analytics-V15 wiki!
   * [4.4 Adobe Analytics V15 and Video Milestone Implementation: BrightCove New Player]
 (https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4.4%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-BrightCove-New-Player)
 
+  * [4.5 Adobe Analytics V15 and Video Milestone Implementation: DTM JS Player implementation](https://github.com/alcazes/Video-in-Adobe-Analytics-V15/wiki/4.5%5D-Adobe-Analytics-V15-and-Video-Milestone-Implementation:-DTM-JS-Player-implementation#step-4-page-load-rule-to-add-video-players)
+
 ---
 ---
 > To Come:
